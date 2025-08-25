@@ -1,0 +1,23 @@
+[
+    {
+    "nome": "Coca Cola Lata 350ml",
+    "imagem": "<img src='img/REFRIGERANTE-COCA-COLA-LATA-350ML-ORIGINAL.png' width='200px'>"
+    },
+    {
+    "nome": "Coca Cola Zero 310ml",
+    "imagem": "<img src='img/cocazero.png' width='200px'>"
+    },
+    {
+    "nome": "Guaraná Lata 350ml",
+    "imagem": "<img src='img/servlet.png' width='200px'>"
+    },
+    {
+    "nome": "Itubaína 355ml",
+    "imagem": "<img src='img/itubaina1.jpg' width='200px'>"
+    },
+    {
+    "nome": "Pepsi Lata 269ml",
+    "imagem": "<img src='img/pepsi.png' width='200px'>"
+    }
+
+]

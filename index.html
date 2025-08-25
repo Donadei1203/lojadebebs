@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>API - Bebida</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header>
+        <p>Home</p>
+        <p>Outros</p>
+        <p>Cadastro</p>
+        <p>Saiba Mais</p>
+    </header>
+    <p class="title">Loja de Bebidas</p>
+    <div class="container">
+        <button class="botao" onclick="mostrarProduto(indice--)"><</button>
+            
+            <div class="produto">
+                <div id="imagem"></div>
+                <div id="nome"></div>
+            </div>
+        
+        <button class="botao" onclick="mostrarProduto(indice++)">></button>
+        
+    </div>
+    <button class="compre" onclick="comprar()">Compra Agora</button>
+    <script src="script.js"></script>
+    <script>
+        var indice = 0
+        if (indice < 0) {
+            indice = 0
+        } else if (indice >= produtos.length) {
+            indice = produtos.length - 1
+        }
+
+    </script>
+</body>
+</html>
